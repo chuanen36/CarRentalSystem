@@ -1,8 +1,14 @@
-//Group Title: Car Rental Management System
-//Group No: 12
-//Group Leader: Lim Xiao Jing 252DT251WV
-//Group Member 1: Fan Boon Bin 252DT251SF
-//Group Member 2: Kee Chuan En 252DT251BF
+//Car Rental System
+//C++
+
+//Features:
+//-register
+//-login
+//-rent car
+//-return car
+//-view rental
+//-display receipt
+//-logout
 
 #include <iostream>
 #include <string>
